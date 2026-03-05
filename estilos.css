@@ -1,0 +1,189 @@
+/* Estilo general */
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Encabezado */
+header{
+    background: linear-gradient(135deg,#6c8ebf,#8faadc);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+header h1{
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+/* Navegación */
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+main{
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* Secciones */
+section{
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+section h2{
+    border-left: 5px solid #6c8ebf;
+    padding-left: 10px;
+    color: #445c8c;
+}
+
+/* PERFIL con imagen al costado */
+#perfil{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+#perfil img{
+    width: 150px;
+    border-radius: 50%;
+    border: 4px solid #6c8ebf;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#perfil div{
+    flex: 1;
+}
+
+#perfil p{
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Lista */
+ul{
+    line-height: 1.8;
+}
+
+/* Tabla */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th{
+    background: #6c8ebf;
+    color: white;
+    padding: 10px;
+}
+
+table td{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover{
+    background: #f2f6ff;
+}
+
+/* Pie de página */
+footer{
+    text-align: center;
+    padding: 15px;
+    background: #6c8ebf;
+    color: white;
+    margin-top: 20px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+/* Tablets */
+@media (max-width: 1024px){
+
+    main{
+        width: 90%;
+    }
+
+}
+
+/* Celulares */
+@media (max-width: 768px){
+
+    header h1{
+        font-size: 22px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main{
+        width: 95%;
+    }
+
+    section{
+        padding: 20px;
+    }
+
+    /* perfil se vuelve vertical */
+    #perfil{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #perfil img{
+        width: 130px;
+    }
+
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px){
+
+    header{
+        padding: 20px;
+    }
+
+    header h1{
+        font-size: 18px;
+    }
+
+    nav{
+        font-size: 14px;
+    }
+
+    table{
+        font-size: 14px;
+    }
+
+    table th, table td{
+        padding: 8px;
+    }
+
+}

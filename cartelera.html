@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Cartelera de Películas</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#f4f6f9;
+margin:0;
+}
+
+header{
+background:#6c8ebf;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+main{
+width:85%;
+margin:auto;
+padding:30px;
+}
+
+/* ===== CARRUSEL ===== */
+
+.carrusel{
+width:500px;
+max-width:90%;
+margin:auto;
+overflow:hidden;
+border-radius:10px;
+}
+
+.slides{
+display:flex;
+gap:40px;
+align-items:center;
+animation:girar 12s linear infinite;
+}
+
+.slides img{
+width:280px;
+border-radius:10px;
+cursor:pointer;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+transition:transform 0.4s;
+}
+
+.slides img:hover{
+transform:scale(1.05);
+}
+
+@keyframes girar{
+0%{transform:translateX(0);}
+100%{transform:translateX(-960px);}
+}
+
+.brillo{
+animation:flash 0.6s;
+}
+
+@keyframes flash{
+0%{filter:brightness(1);}
+50%{filter:brightness(2.5);}
+100%{filter:brightness(1);}
+}
+
+/* ===== CARTELERA ===== */
+
+.cartelera{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:40px;
+}
+
+/* TARJETAS FLOTANTES */
+
+.pelicula{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+width:300px;
+padding:20px;
+text-align:center;
+animation:flotar 4s ease-in-out infinite;
+transition:transform 0.3s, box-shadow 0.3s;
+}
+
+/* animación flotante */
+
+@keyframes flotar{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+/* efecto elegante al pasar el mouse */
+
+.pelicula:hover{
+transform:translateY(-15px) scale(1.03);
+box-shadow:0 12px 25px rgba(0,0,0,0.25);
+}
+
+.pelicula img{
+width:100%;
+border-radius:8px;
+}
+
+.pelicula h3{
+color:#445c8c;
+}
+
+footer{
+text-align:center;
+background:#6c8ebf;
+color:white;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Mi Cartelera de Películas</h1>
+
+<nav>
+<a href="index.html">Volver al Curriculum</a>
+</nav>
+
+</header>
+
+<main>
+
+<!-- CARRUSEL -->
+
+<div class="carrusel">
+
+<div class="slides">
+
+<img src="img/exorcista.jpg" onclick="brillar(this)">
+<img src="img/huerfana.jpg" onclick="brillar(this)">
+<img src="img/llorona.jpg" onclick="brillar(this)">
+
+<img src="img/exorcista.jpg" onclick="brillar(this)">
+<img src="img/huerfana.jpg" onclick="brillar(this)">
+<img src="img/llorona.jpg" onclick="brillar(this)">
+
+</div>
+
+</div>
+
+<!-- CARTELERA -->
+
+<div class="cartelera">
+
+<div class="pelicula">
+<img src="img/exorcista.jpg">
+<h3>El Exorcista</h3>
+<p>
+Película clásica de terror donde una niña es poseída por un demonio
+y dos sacerdotes intentan salvarla mediante un peligroso exorcismo.
+</p>
+</div>
+
+<div class="pelicula">
+<img src="img/huerfana.jpg">
+<h3>La Huérfana</h3>
+<p>
+Una pareja adopta a una niña llamada Esther, pero pronto descubren
+que oculta un oscuro secreto.
+</p>
+</div>
+
+<div class="pelicula">
+<img src="img/llorona.jpg">
+<h3>La Llorona</h3>
+<p>
+Película basada en la famosa leyenda latinoamericana del espíritu
+de una mujer que busca a sus hijos.
+</p>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+<p>Cartelera de Películas - 2026</p>
+</footer>
+
+<script>
+
+function brillar(img){
+
+img.classList.add("brillo")
+
+setTimeout(()=>{
+img.classList.remove("brillo")
+},600)
+
+}
+
+</script>
+
+</body>
+</html>
